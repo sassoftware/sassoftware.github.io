@@ -716,7 +716,7 @@ td:last-child {
 	background-color: var(--theme-hue);
 	letter-spacing: .25rem;
 	text-transform: uppercase;
-	font-size: 55%;
+	font-size: 60%;
 	font-weight: bolder;
 	font-family: monospace;
 	border: 1px solid var(--border-color);
@@ -728,7 +728,7 @@ td:last-child {
 	color: var(--button-inverted-accent);
 	letter-spacing: .25rem;
 	text-transform: uppercase;
-	font-size: 55%;
+	font-size: 60%;
 	font-weight: bolder;
 	font-family: monospace;
 	display: inline-block;
