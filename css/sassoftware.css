@@ -714,13 +714,23 @@ td:last-child {
 .u-badge {
 	color: white;
 	background-color: var(--theme-hue);
-	letter-spacing: .15rem;
+	letter-spacing: .25rem;
 	text-transform: uppercase;
-	font-size: 50%;
+	font-size: 55%;
 	font-weight: bolder;
-	border: 1px solid var(--theme-hue);
+	font-family: monospace;
+	border: 1px solid var(--border-color);
 	border-radius: .35rem;
 	padding: 1rem 1rem .7rem 1rem;
+	display: inline-block;
+}
+.u-badge-inverted {
+	color: var(--button-inverted-accent);
+	letter-spacing: .25rem;
+	text-transform: uppercase;
+	font-size: 55%;
+	font-weight: bolder;
+	font-family: monospace;
 	display: inline-block;
 }
 .u-img-hero {
